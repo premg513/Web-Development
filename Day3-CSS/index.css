@@ -33,7 +33,7 @@ section {
   display: flex;
   justify-content: center;
   align-items: center;
-
+  background-color: green;
   color: white;
   font-weight: bold;
 }
@@ -389,7 +389,7 @@ section {
   top: 0;
   left: 0;
 
-  z-index: 1;
+  z-index: 2;
 }
 
 .z-box2 {
@@ -403,7 +403,7 @@ section {
   top: 50px;
   left: 50px;
 
-  z-index: 2;
+  z-index: 1;
 
   /*
     Higher z-index comes front
@@ -451,7 +451,7 @@ section {
 .non-responsive-container {
   display: flex;
 
-  gap: 20px;
+  justify-content: space-between;
 
   margin-bottom: 50px;
 }
@@ -484,7 +484,7 @@ section {
 
   gap: 20px;
 
-  flex-wrap: wrap;
+  
 
   /*
     Allows next line
