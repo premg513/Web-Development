@@ -1,0 +1,169 @@
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+body {
+  /* Removes default browser spacing */
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  background-color: #f4f4f4;
+
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+/* =====================================
+   BOX MODEL
+===================================== */
+
+.box-model-card {
+  /* CONTENT AREA */
+  width: 300px;
+
+  height: 180px;
+
+  background-color: lightblue;
+
+  /* PADDING
+     Space inside border
+  */
+  padding: 20px;
+
+  /* BORDER */
+  border: 5px solid green;
+
+  /* MARGIN
+     Space outside element
+  */
+  margin: auto;
+
+  /* Keeps width fixed properly */
+  box-sizing: border-box;
+}
+
+/* =====================================
+   CSS UNITS
+===================================== */
+
+.px-example {
+  /* Fixed size */
+  font-size: 20px;
+}
+
+.percent-example {
+  /* Takes 50% width of parent */
+  width: 50%;
+
+  background-color: pink;
+
+  padding: 10px;
+
+  margin-top: 20px;
+}
+
+.vh-example {
+  /* 30% of screen height */
+  height: 30vh;
+
+  background-color: lightgreen;
+
+  margin-top: 20px;
+
+  padding: 10px;
+}
+
+.rem-example {
+  /* 2 times root font size */
+  font-size: 2rem;
+
+  margin-top: 20px;
+}
+
+/* =====================================
+   DISPLAY PROPERTY
+===================================== */
+
+.block-element {
+  /*
+    Takes full width
+    Starts new line
+  */
+  display: block;
+
+  background-color: orange;
+
+  padding: 10px;
+
+  margin-bottom: 20px;
+}
+
+.inline-element {
+  /*
+    Takes only content width
+    Same line
+  */
+  display: inline;
+
+  background-color: yellow;
+
+  padding: 10px;
+}
+
+.inline-block-element {
+  /*
+    Same line + width/height works
+  */
+  display: inline-block;
+
+  width: 150px;
+
+  height: 80px;
+
+  background-color: violet;
+
+  padding: 10px;
+}
+
+/* =====================================
+   FLEXBOX
+===================================== */
+
+.flex-container {
+  /* Enables Flexbox */
+  display: flex;
+
+  /* Horizontal alignment */
+  justify-content: space-between;
+
+  /* Vertical alignment */
+  align-items: center;
+
+  gap: 20px;
+
+  background-color: white;
+
+  padding: 20px;
+}
+
+.flex-item {
+  background-color: steelblue;
+
+  color: white;
+
+  width: 100px;
+
+  padding: 30px;
+
+  text-align: center;
+}
