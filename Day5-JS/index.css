@@ -1,0 +1,203 @@
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background-color: #f4f4f4;
+
+  padding: 40px;
+}
+
+/* =========================================
+   COMMON SECTION
+========================================= */
+
+.container {
+
+  background-color: white;
+
+  padding: 30px;
+
+  margin-bottom: 40px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.container h1,
+.container h2 {
+
+  margin-bottom: 20px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+
+  padding: 12px 20px;
+
+  border: none;
+
+  background-color: royalblue;
+
+  color: white;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+
+  margin-top: 10px;
+}
+
+button:hover {
+
+  background-color: black;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+input {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 15px;
+
+  border: 2px solid #ccc;
+
+  border-radius: 5px;
+}
+
+/* =========================================
+   COUNTER BUTTONS
+========================================= */
+
+.button-group {
+
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+#message {
+
+  margin-top: 20px;
+
+  font-weight: bold;
+}
+
+/* =========================================
+   TASK SECTION
+========================================= */
+
+.task-section {
+
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 10px;
+}
+
+.task-section h1,
+.task-section h2 {
+
+  margin-bottom: 20px;
+}
+
+.task-section ul {
+
+  padding-left: 20px;
+}
+
+.task-section li {
+
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  body {
+
+    padding: 20px;
+  }
+
+  .button-group {
+
+    flex-direction: column;
+  }
+}
+
+
+/* =========================================
+   QUERY SELECTOR TEXT
+========================================= */
+
+.text {
+
+  font-size: 20px;
+
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   BOXES
+========================================= */
+
+.box-container {
+
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+  margin-top: 20px;
+}
+
+.box {
+
+  width: 120px;
+
+  height: 120px;
+
+  background-color: royalblue;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 10px;
+}
