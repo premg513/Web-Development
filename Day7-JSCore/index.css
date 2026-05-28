@@ -1,0 +1,122 @@
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background-color: #f4f4f4;
+
+  padding: 40px;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+
+  background-color: white;
+
+  padding: 30px;
+
+  margin-bottom: 40px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+
+  padding: 12px 20px;
+
+  border: none;
+
+  background-color: royalblue;
+
+  color: white;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+
+  margin-top: 20px;
+}
+
+button:hover {
+
+  background-color: black;
+}
+
+/* =========================================
+   LIST
+========================================= */
+
+ul {
+
+  margin-top: 20px;
+
+  padding-left: 20px;
+}
+
+li {
+
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   PRODUCT CARDS
+========================================= */
+
+#product-container,
+#filter-products {
+
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+  margin-top: 20px;
+}
+
+.card {
+
+  width: 200px;
+
+  background-color: royalblue;
+
+  color: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+}
+
+/* =========================================
+   TASK SECTION
+========================================= */
+
+.task-section {
+
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 10px;
+}
